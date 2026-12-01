@@ -12,3 +12,31 @@ body{
         padding: 1rem;
     }
 }
+
+#container1 {
+  border: 4px solid rgb(255, 248, 231);
+  padding: 30px;
+  background-color: black;
+  padding: 2px 5px;
+  width: 40%;
+  margin-top: 0px;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 20px;
+}
+
+#container2 {
+  border: 4px solid rgb(255, 248, 231);
+  padding: 30px;
+  margin: 40px;
+  background-color: black;
+  padding: 2px 5px;
+  width: 40%;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 30px;
+}
+
+#containerforheadtext {
+  margin-top: 140px;
+}
